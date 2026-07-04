@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "incident-engine",
+      "name": "Incident Engine",
+      "enabled": true,
+      "required": true
+    },
+    {
+      "id": "compatibility-manager",
+      "name": "Compatibility Manager",
+      "enabled": true,
+      "required": true
+    },
+    {
+      "id": "configuration-center",
+      "name": "Configuration Center",
+      "enabled": true,
+      "required": true
+    }
+  ]
+}
