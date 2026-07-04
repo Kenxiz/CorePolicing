@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <installManifest product="CorePolicing" version="0.1.0">
   <requiredGameFile relativePath="GTA5.exe" />
+  <file source="plugins/LSPDFR/CorePolicing.dll" target="plugins/LSPDFR/CorePolicing.dll" required="true" />
   <file source="plugins/LSPDFR/CorePolicing/CorePolicing.ini" target="plugins/LSPDFR/CorePolicing/CorePolicing.ini" required="true" config="true" />
   <file source="plugins/LSPDFR/CorePolicing/modules.json" target="plugins/LSPDFR/CorePolicing/modules.json" required="true" />
   <file source="plugins/LSPDFR/CorePolicing/Localization/en-US.json" target="plugins/LSPDFR/CorePolicing/Localization/en-US.json" required="true" />

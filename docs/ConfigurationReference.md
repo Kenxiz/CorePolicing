@@ -14,4 +14,16 @@ The automatic installer manages `plugins\LSPDFR\CorePolicing\CorePolicing.ini`.
 - `CompatibilityScanning`: `true` or `false`.
 - `AutomaticBackups`: `true` or `false`.
 
+## Included Modules
+
+- `compatibility-manager`
+- `dispatch`
+- `interaction-system`
+- `ai-behavior`
+- `traffic-stop`
+- `search-evidence`
+- `backup-coordination`
+- `pursuit-management`
+- `records`
+
 The configuration panel validates values before saving and writes missing keys with safe defaults.

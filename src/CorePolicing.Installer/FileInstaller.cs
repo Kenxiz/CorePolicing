@@ -40,6 +40,12 @@ namespace CorePolicing.Installer
 
                 if (!File.Exists(source))
                 {
+                    if (EmbeddedResourcePayload.TryWrite(file.Source, target))
+                    {
+                        Report(progress, "Installed embedded resource: " + file.Target);
+                        continue;
+                    }
+
                     if (EmbeddedPayload.TryWrite(file.Source, target))
                     {
                         Report(progress, "Installed embedded payload: " + file.Target);

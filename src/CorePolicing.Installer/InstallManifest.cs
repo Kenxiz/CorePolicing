@@ -66,6 +66,11 @@ namespace CorePolicing.Installer
             manifest.Version = "0.1.0";
             manifest.RequiredGameFile = "GTA5.exe";
             manifest.Files.Add(new ManifestFile(
+                Normalize("plugins/LSPDFR/CorePolicing.dll"),
+                Normalize("plugins/LSPDFR/CorePolicing.dll"),
+                true,
+                false));
+            manifest.Files.Add(new ManifestFile(
                 Normalize("plugins/LSPDFR/CorePolicing/CorePolicing.ini"),
                 Normalize("plugins/LSPDFR/CorePolicing/CorePolicing.ini"),
                 true,

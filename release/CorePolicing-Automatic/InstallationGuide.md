@@ -36,6 +36,7 @@ CorePolicing installs under:
 GTA V Directory
 |-- plugins
 |   `-- LSPDFR
+|       |-- CorePolicing.dll
 |       `-- CorePolicing
 |           |-- CorePolicing.ini
 |           |-- modules.json

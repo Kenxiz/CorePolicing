@@ -18,6 +18,54 @@
       "name": "Configuration Center",
       "enabled": true,
       "required": true
+    },
+    {
+      "id": "dispatch",
+      "name": "Dispatch System",
+      "enabled": true,
+      "required": false
+    },
+    {
+      "id": "interaction-system",
+      "name": "Unified Interaction System",
+      "enabled": true,
+      "required": false
+    },
+    {
+      "id": "ai-behavior",
+      "name": "AI Behavior Engine",
+      "enabled": true,
+      "required": false
+    },
+    {
+      "id": "traffic-stop",
+      "name": "Traffic Stop System",
+      "enabled": true,
+      "required": false
+    },
+    {
+      "id": "search-evidence",
+      "name": "Search and Evidence System",
+      "enabled": true,
+      "required": false
+    },
+    {
+      "id": "backup-coordination",
+      "name": "Backup Coordination",
+      "enabled": true,
+      "required": false
+    },
+    {
+      "id": "pursuit-management",
+      "name": "Pursuit Management",
+      "enabled": true,
+      "required": false
+    },
+    {
+      "id": "records",
+      "name": "Computer and Records System",
+      "enabled": true,
+      "required": false
     }
   ]
 }
